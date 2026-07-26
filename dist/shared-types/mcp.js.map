@@ -1,0 +1,1 @@
+{"version":3,"file":"mcp.js","sourceRoot":"","sources":["../../src/shared-types/mcp.ts"],"names":[],"mappings":"AAwBA,MAAM,CAAC,MAAM,uBAAuB,GAAoC;IACtE,SAAS,EAAE,mBAAmB;IAC9B,MAAM,EAAE,qBAAqB;IAC7B,IAAI,EAAE,qBAAqB;IAC3B,cAAc,EAAE,uBAAuB;IACvC,UAAU,EAAE,uBAAuB;IACnC,aAAa,EAAE,eAAe;CAC/B,CAAC"}
